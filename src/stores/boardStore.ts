@@ -1,7 +1,6 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 import type { Task } from '@/types';
-import { taskService } from '@/services/taskService';
 
 interface BoardStoreState {
   tasks: Task[];

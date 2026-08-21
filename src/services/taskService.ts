@@ -2,7 +2,7 @@ import mockData from '@/data/mock-data.json';
 import type { Task, Comment, User } from '@/types';
 
 // In-memory store for tasks (simulates backend)
-let tasksStore: Task[] = [...mockData.tasks];
+let tasksStore: Task[] = mockData.tasks as Task[];
 let commentsStore: Comment[] = [...mockData.comments];
 
 export const taskService = {
@@ -112,7 +112,7 @@ export const taskService = {
   },
 
   resetTasks: (): void => {
-    tasksStore = [...mockData.tasks];
+    tasksStore = mockData.tasks as Task[];
     commentsStore = [...mockData.comments];
   },
 };

@@ -1,6 +1,6 @@
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { taskService } from '@/services/taskService';
-import type { Task, Comment, User } from '@/types';
+import type { Task } from '@/types';
 
 export const useTasks = () => {
   const queryClient = useQueryClient();

@@ -19,7 +19,7 @@ export const NotificationBell: React.FC = () => {
     // Initial load
     loadNotifications();
 
-    let intervalId: NodeJS.Timeout | null = null;
+    let intervalId: ReturnType<typeof setInterval> | null = null;
 
     const startPolling = () => {
       if (!intervalId) {

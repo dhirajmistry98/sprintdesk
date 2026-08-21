@@ -16,7 +16,6 @@ import {
 } from 'recharts';
 import { useTasks } from '@/hooks/useTasks';
 import { useBoard } from '@/hooks/useBoard';
-import type { Task } from '@/types';
 import { SkeletonCard } from '@/components/ui/Skeleton';
 
 export const Analytics: React.FC = () => {

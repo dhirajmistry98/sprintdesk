@@ -1,5 +1,4 @@
 import { useBoardStore } from '@/stores/boardStore';
-import type { Task } from '@/types';
 
 export const useBoard = () => {
   const {

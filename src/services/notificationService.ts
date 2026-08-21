@@ -2,7 +2,7 @@ import axios from 'axios';
 import mockData from '@/data/mock-data.json';
 import type { Notification } from '@/types';
 
-let notificationsStore: Notification[] = [...mockData.notifications];
+let notificationsStore: Notification[] = mockData.notifications as Notification[];
 let nextNotificationId = Math.max(...notificationsStore.map(n => n.id), 100);
 let lastPolledIndex = 0;
 
@@ -90,6 +90,6 @@ export const notificationService = {
   },
 
   resetNotifications: (): void => {
-    notificationsStore = [...mockData.notifications];
+    notificationsStore = mockData.notifications as Notification[];
   },
 };

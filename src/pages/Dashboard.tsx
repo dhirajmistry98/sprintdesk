@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React from 'react';
 import { useTasks } from '@/hooks/useTasks';
 import { useBoard } from '@/hooks/useBoard';
 import { SkeletonCard } from '@/components/ui/Skeleton';
