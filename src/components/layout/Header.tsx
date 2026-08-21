@@ -1,10 +1,9 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { Menu, X, Moon, Sun, LogOut } from 'lucide-react';
 import { useAuth } from '@/hooks/useAuth';
 import { useThemeStore } from '@/stores/themeStore';
 import { useNavigate } from 'react-router-dom';
 import { NotificationBell } from '@/components/notifications/NotificationBell';
-import { Button } from '@/components/ui/Button';
 
 interface HeaderProps {
   onMenuToggle: () => void;
